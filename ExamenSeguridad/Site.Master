@@ -1,0 +1,57 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="ExamenSeguridad.Site1" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Sistema de Seguridad - Examen</title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+
+    <script type="text/javascript">
+        // Variables enviadas desde el servidor o calculadas
+        var sessionTimeoutSeconds = <%= Session.Timeout * 60 %>;
+        var loginRedirectUrl = '<%= ResolveUrl("~/Login.aspx") %>';
+        var warningSecondsBefore = 30; // Avisar 1 minuto antes
+
+        function SessionWarning() {
+            var warningTime = (sessionTimeoutSeconds - warningSecondsBefore) * 1000;
+            if (warningTime > 0) {
+                setTimeout(function () {
+                    alert('¡Atención! Su sesión está por expirar por inactividad.');
+                }, warningTime);
+            }
+        }
+
+        function RedirectToLogin() {
+            var totalTime = sessionTimeoutSeconds * 1000;
+            setTimeout(function () {
+                // Redirige automáticamente al agotarse el tiempo
+                window.location.href = loginRedirectUrl;
+            }, totalTime);
+        }
+
+        window.onload = function () {
+            SessionWarning();
+            RedirectToLogin();
+        };
+    </script>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div style="text-align:right; padding:10px; border-bottom: 1px solid #ccc;">
+            <asp:Label ID="lblUsuario" runat="server" Font-Bold="true"></asp:Label> 
+            | 
+            <asp:LinkButton ID="btnSalir" runat="server" OnClick="btnSalir_Click">Cerrar Sesión</asp:LinkButton>
+        </div>
+
+        <div style="padding:20px;">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>
+
+
+

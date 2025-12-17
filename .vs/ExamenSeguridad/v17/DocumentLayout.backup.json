@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\choqu\\OneDrive\\Documentos\\CICLO VI-2025-2\\DESARROLLO DE APLICACIONES I\\PA\u0027s\\FINAL\\ExamenSeguridad\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F5AE100-A040-4729-A9D9-BE7B490B0D52}|ExamenSeguridad\\ExamenSeguridad.csproj|c:\\users\\choqu\\onedrive\\documentos\\ciclo vi-2025-2\\desarrollo de aplicaciones i\\pa\u0027s\\final\\examenseguridad\\examenseguridad\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{0F5AE100-A040-4729-A9D9-BE7B490B0D52}|ExamenSeguridad\\ExamenSeguridad.csproj|solutionrelative:examenseguridad\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F5AE100-A040-4729-A9D9-BE7B490B0D52}|ExamenSeguridad\\ExamenSeguridad.csproj|c:\\users\\choqu\\onedrive\\documentos\\ciclo vi-2025-2\\desarrollo de aplicaciones i\\pa\u0027s\\final\\examenseguridad\\examenseguridad\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0F5AE100-A040-4729-A9D9-BE7B490B0D52}|ExamenSeguridad\\ExamenSeguridad.csproj|solutionrelative:examenseguridad\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F5AE100-A040-4729-A9D9-BE7B490B0D52}|ExamenSeguridad\\ExamenSeguridad.csproj|c:\\users\\choqu\\onedrive\\documentos\\ciclo vi-2025-2\\desarrollo de aplicaciones i\\pa\u0027s\\final\\examenseguridad\\examenseguridad\\site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F5AE100-A040-4729-A9D9-BE7B490B0D52}|ExamenSeguridad\\ExamenSeguridad.csproj|solutionrelative:examenseguridad\\site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a83394e3-39c2-4678-a3c8-364b69d78fd3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\choqu\\OneDrive\\Documentos\\CICLO VI-2025-2\\DESARROLLO DE APLICACIONES I\\PA\u0027s\\FINAL\\ExamenSeguridad\\ExamenSeguridad\\Web.config",
+              "RelativeDocumentMoniker": "ExamenSeguridad\\Web.config",
+              "ToolTip": "C:\\Users\\choqu\\OneDrive\\Documentos\\CICLO VI-2025-2\\DESARROLLO DE APLICACIONES I\\PA\u0027s\\FINAL\\ExamenSeguridad\\ExamenSeguridad\\Web.config",
+              "RelativeToolTip": "ExamenSeguridad\\Web.config",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-17T04:09:55.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\choqu\\OneDrive\\Documentos\\CICLO VI-2025-2\\DESARROLLO DE APLICACIONES I\\PA\u0027s\\FINAL\\ExamenSeguridad\\ExamenSeguridad\\Site.Master",
+              "RelativeDocumentMoniker": "ExamenSeguridad\\Site.Master",
+              "ToolTip": "C:\\Users\\choqu\\OneDrive\\Documentos\\CICLO VI-2025-2\\DESARROLLO DE APLICACIONES I\\PA\u0027s\\FINAL\\ExamenSeguridad\\ExamenSeguridad\\Site.Master*",
+              "RelativeToolTip": "ExamenSeguridad\\Site.Master*",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-17T03:36:59.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Site.Master.cs",
+              "DocumentMoniker": "C:\\Users\\choqu\\OneDrive\\Documentos\\CICLO VI-2025-2\\DESARROLLO DE APLICACIONES I\\PA\u0027s\\FINAL\\ExamenSeguridad\\ExamenSeguridad\\Site.Master.cs",
+              "RelativeDocumentMoniker": "ExamenSeguridad\\Site.Master.cs",
+              "ToolTip": "C:\\Users\\choqu\\OneDrive\\Documentos\\CICLO VI-2025-2\\DESARROLLO DE APLICACIONES I\\PA\u0027s\\FINAL\\ExamenSeguridad\\ExamenSeguridad\\Site.Master.cs",
+              "RelativeToolTip": "ExamenSeguridad\\Site.Master.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T02:46:02.968Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
